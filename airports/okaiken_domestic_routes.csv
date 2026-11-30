@@ -1,0 +1,376 @@
+from,to,km,est_pax,airlines,aircraft,seats,daily_freq,source
+Okami-Tobu International Airport,Aizawa International Airport,544,29276,"Okaiken Air, Sanesair",P20,50,2.0,passenger
+Okami-Tobu International Airport,Akagi Airport,532,67452,"Okaiken Air, O-Air",P20,50,4.5,passenger
+Okami-Tobu International Airport,Aomori Airport,1570,13466,"O-Air, Air Okaiken",P90,90,0.5,passenger
+Okami-Tobu International Airport,Ayabe Airport,824,69149,"O-Air, Air Okaiken",P20,50,4.6,passenger
+Okami-Tobu International Airport,Daisen Airport,65,45083,"O-Air, Air Okaiken",P20,50,3.0,passenger
+Okami-Tobu International Airport,Fukui Airport,544,20441,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Okami-Tobu International Airport,Fukushima Airport,77,461529,"Okaiken Air, Sanesair",S700,310,5.0,passenger
+Okami-Tobu International Airport,Gono Airport,560,27017,"O-Air, Air Okaiken",P90,90,1.0,passenger
+Okami-Tobu International Airport,Haru International Airport,364,96166,"Okaiken Air, Sanesair",P110-200,160,2.0,passenger
+Okami-Tobu International Airport,Ikata Airport,767,29113,"O-Air, Air Okaiken",P20,50,1.9,passenger
+Okami-Tobu International Airport,Ishii Airport,498,29157,"O-Air, Air Okaiken",P20,50,1.9,passenger
+Okami-Tobu International Airport,Ishijima Airport,587,225572,"Okaiken Air, Sanesair",P20,50,15.1,passenger
+Okami-Tobu International Airport,Ishiwara Airport,266,60351,"Okaiken Air, O-Air",P20,50,4.0,passenger
+Okami-Tobu International Airport,Kaita Airport,592,54918,"Okaiken Air, O-Air",P90,90,2.0,passenger
+Okami-Tobu International Airport,Kamezaki Airport,554,52810,"Okaiken Air, O-Air",P90,90,2.0,passenger
+Okami-Tobu International Airport,Kamiya Airport,913,21893,"O-Air, Air Okaiken",P110-200,160,0.5,passenger
+Okami-Tobu International Airport,Kesennuma Airport,637,24890,"O-Air, Air Okaiken",P110-200,160,0.5,passenger
+Okami-Tobu International Airport,Kii Airport,1400,11924,"O-Air, Air Okaiken",P90,90,0.4,passenger
+Okami-Tobu International Airport,Kijimadaira Airport,505,77547,"Okaiken Air, O-Air",P110-100,130,2.0,passenger
+Okami-Tobu International Airport,Kiso Onan Airport,556,68633,"Okaiken Air, O-Air",P20,50,4.6,passenger
+Okami-Tobu International Airport,Kofuyama Airport,153,37755,"O-Air, Air Okaiken",P110-100,130,1.0,passenger
+Okami-Tobu International Airport,Kosakamoto Airport,787,60277,"O-Air, Air Okaiken",P20,50,4.0,passenger
+Okami-Tobu International Airport,Kudamatsu Airport,61,28745,"O-Air, Air Okaiken",P20,50,1.9,passenger
+Okami-Tobu International Airport,Kumagawa Airport,1043,59302,"Okaiken Air, O-Air",P20,50,4.0,passenger
+Okami-Tobu International Airport,Kurosaki Airport,857,45157,"Okaiken Air, O-Air",P20,50,3.0,passenger
+Okami-Tobu International Airport,Kushimoto Airport,582,42650,"Okaiken Air, O-Air",P20,50,2.8,passenger
+Okami-Tobu International Airport,Matsumoto Airport,824,19570,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Okami-Tobu International Airport,Minatojima Airport,700,43098,"Okaiken Air, O-Air",P20,50,2.9,passenger
+Okami-Tobu International Airport,Mito Nado Kabe Airport,799,109461,"Okaiken Air, Sanesair",P90,90,4.1,passenger
+Okami-Tobu International Airport,Mizuno Airport,1272,15833,"O-Air, Air Okaiken",P20,50,1.1,passenger
+Okami-Tobu International Airport,Mutsu Airport,1295,14748,"O-Air, Air Okaiken",P20,50,1.0,passenger
+Okami-Tobu International Airport,Nagayama Airport,929,20530,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Okami-Tobu International Airport,Noto Airport,600,111490,"Okaiken Air, Sanesair",P90,90,4.1,passenger
+Okami-Tobu International Airport,Obama Airport,943,23198,"O-Air, Air Okaiken",P110-200,160,0.5,passenger
+Okami-Tobu International Airport,Obara Airport,672,21819,"O-Air, Air Okaiken",P110-200,160,0.5,passenger
+Okami-Tobu International Airport,Oda Airport,680,13728,"O-Air, Air Okaiken",P90,90,0.5,passenger
+Okami-Tobu International Airport,Odate Airport,112,46240,"O-Air, Air Okaiken",S700,310,0.5,passenger
+Okami-Tobu International Airport,Ogaki Airport,509,68462,"Okaiken Air, O-Air",P20,50,4.6,passenger
+Okami-Tobu International Airport,Oita Airport,1672,48328,"O-Air, Air Okaiken",P110-200,160,1.0,passenger
+Okami-Tobu International Airport,Okawa Airport,290,45878,"O-Air, Air Okaiken",S700,310,0.5,passenger
+Okami-Tobu International Airport,Okayama-Sanzu Airport,381,47365,"Okaiken Air, O-Air",P110-200,160,1.0,passenger
+Okami-Tobu International Airport,Sakai Airport,1217,51539,"Okaiken Air, O-Air",P90,90,1.9,passenger
+Okami-Tobu International Airport,Sangoku-Minato Airport,591,56341,"Okaiken Air, O-Air",P90,90,2.1,passenger
+Okami-Tobu International Airport,Sedo Airport,574,68174,"Okaiken Air, O-Air",P20,50,4.6,passenger
+Okami-Tobu International Airport,Senboku Airport,101,48590,"O-Air, Air Okaiken",P110-200,160,1.0,passenger
+Okami-Tobu International Airport,Sendai Airport,149,52161,"O-Air, Air Okaiken",P90,90,1.9,passenger
+Okami-Tobu International Airport,Shimabara Airport,503,73569,"Okaiken Air, O-Air",P20,50,4.9,passenger
+Okami-Tobu International Airport,Shinagawa Airport,189,134941,"Okaiken Air, Sanesair",P90,90,5.0,passenger
+Okami-Tobu International Airport,Shiogami Airport,539,23158,"O-Air, Air Okaiken",P110-200,160,0.5,passenger
+Okami-Tobu International Airport,Shirakawa Tenno International Airport,779,300095,"Okaiken Air, Sanesair",P20,50,20.1,passenger
+Okami-Tobu International Airport,Suzuka Airport,620,58703,"Okaiken Air, O-Air",P20,50,3.9,passenger
+Okami-Tobu International Airport,Tabuse Airport,510,71437,"Okaiken Air, O-Air",P20,50,4.8,passenger
+Okami-Tobu International Airport,Toyohama Airport,64,38394,"O-Air, Air Okaiken",P110-100,130,1.0,passenger
+Okami-Tobu International Airport,Tsuda Airport,488,74758,"Okaiken Air, Sanesair",P20,50,5.0,passenger
+Okami-Tobu International Airport,Tsukumo Airport,208,46484,"O-Air, Air Okaiken",S700,310,0.5,passenger
+Okami-Tobu International Airport,Uken Airport,172,42855,"O-Air, Air Okaiken",P20,50,2.9,passenger
+Okami-Tobu International Airport,Urayasu Airport,591,33553,"O-Air, Air Okaiken",P20,50,2.2,passenger
+Okami-Tobu International Airport,Uruwa Airport,1217,14984,"O-Air, Air Okaiken",P20,50,1.0,passenger
+Okami-Tobu International Airport,Waseda Airport,193,3644,"O-Air, Air Okaiken",P20,50,0.5,passenger
+Okami-Tobu International Airport,Watarai Airport,1029,47247,"Okaiken Air, O-Air",P110-200,160,1.0,passenger
+Okami-Tobu International Airport,Yamagishi Airport,712,25292,"O-Air, Air Okaiken",P110-200,160,0.5,passenger
+Okami-Tobu International Airport,Yokokawa Airport,893,25211,"O-Air, Air Okaiken",P110-200,160,0.5,passenger
+Okami-Tobu International Airport,Yuzawa Airport,837,33647,"O-Air, Air Okaiken",P110-100,130,0.9,passenger
+Tokuyama Hirao Airport,Aizawa International Airport,516,23432,"Okaiken Air, Sanesair",P110-200,160,0.5,passenger
+Tokuyama Hirao Airport,Akagi Airport,499,54199,"Okaiken Air, O-Air",P90,90,2.0,passenger
+Tokuyama Hirao Airport,Aomori Airport,1521,10698,"O-Air, Air Okaiken",P90,90,0.4,passenger
+Tokuyama Hirao Airport,Ayabe Airport,773,55560,"O-Air, Air Okaiken",P90,90,2.1,passenger
+Tokuyama Hirao Airport,Daisen Airport,117,28836,"O-Air, Air Okaiken",P20,50,1.9,passenger
+Tokuyama Hirao Airport,Fukui Airport,499,16554,"O-Air, Air Okaiken",P20,50,1.1,passenger
+Tokuyama Hirao Airport,Fukushima Airport,105,325326,"Okaiken Air, Sanesair",P90,90,12.1,passenger
+Tokuyama Hirao Airport,Gono Airport,512,21904,"O-Air, Air Okaiken",P110-200,160,0.5,passenger
+Tokuyama Hirao Airport,Goshiki Airport,103,36787,"O-Air, Air Okaiken",P110-100,130,0.9,passenger
+Tokuyama Hirao Airport,Haru International Airport,322,78871,"Okaiken Air, Sanesair",P110-100,130,2.0,passenger
+Tokuyama Hirao Airport,Ikata Airport,717,23420,"O-Air, Air Okaiken",P110-200,160,0.5,passenger
+Tokuyama Hirao Airport,Ishii Airport,451,23718,"O-Air, Air Okaiken",P110-200,160,0.5,passenger
+Tokuyama Hirao Airport,Ishijima Airport,552,181090,"Okaiken Air, Sanesair",P20,50,12.1,passenger
+Tokuyama Hirao Airport,Ishiwara Airport,215,51087,"Okaiken Air, O-Air",P90,90,1.9,passenger
+Tokuyama Hirao Airport,Kaita Airport,564,43888,"Okaiken Air, O-Air",P20,50,2.9,passenger
+Tokuyama Hirao Airport,Kamezaki Airport,515,42567,"Okaiken Air, O-Air",P20,50,2.8,passenger
+Tokuyama Hirao Airport,Kamiya Airport,862,17551,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Tokuyama Hirao Airport,Kesennuma Airport,588,20112,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Tokuyama Hirao Airport,Kii Airport,1350,9489,"O-Air, Air Okaiken",P20,50,0.6,passenger
+Tokuyama Hirao Airport,Kijimadaira Airport,457,63097,"Okaiken Air, O-Air",P20,50,4.2,passenger
+Tokuyama Hirao Airport,Kiso Onan Airport,508,55657,"Okaiken Air, O-Air",P90,90,2.1,passenger
+Tokuyama Hirao Airport,Kofuyama Airport,104,33956,"O-Air, Air Okaiken",P110-100,130,0.9,passenger
+Tokuyama Hirao Airport,Kosakamoto Airport,736,48484,"O-Air, Air Okaiken",P110-200,160,1.0,passenger
+Tokuyama Hirao Airport,Kumagawa Airport,993,47402,"Okaiken Air, O-Air",P110-200,160,1.0,passenger
+Tokuyama Hirao Airport,Kurosaki Airport,806,36251,"Okaiken Air, O-Air",P110-100,130,0.9,passenger
+Tokuyama Hirao Airport,Kushimoto Airport,532,34581,"Okaiken Air, O-Air",P110-100,130,0.9,passenger
+Tokuyama Hirao Airport,Matsumoto Airport,772,15731,"O-Air, Air Okaiken",P20,50,1.1,passenger
+Tokuyama Hirao Airport,Minatojima Airport,648,34790,"Okaiken Air, O-Air",P110-100,130,0.9,passenger
+Tokuyama Hirao Airport,Mito Nado Kabe Airport,749,87973,"Okaiken Air, Sanesair",P20,50,5.9,passenger
+Tokuyama Hirao Airport,Mizuno Airport,1222,12616,"O-Air, Air Okaiken",P90,90,0.5,passenger
+Tokuyama Hirao Airport,Mutsu Airport,1246,11745,"O-Air, Air Okaiken",P90,90,0.4,passenger
+Tokuyama Hirao Airport,Nagayama Airport,878,16453,"O-Air, Air Okaiken",P20,50,1.1,passenger
+Tokuyama Hirao Airport,Noto Airport,562,89629,"Okaiken Air, Sanesair",P20,50,6.0,passenger
+Tokuyama Hirao Airport,Obama Airport,893,18578,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Tokuyama Hirao Airport,Obara Airport,623,17604,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Tokuyama Hirao Airport,Oda Airport,656,10923,"O-Air, Air Okaiken",P90,90,0.4,passenger
+Tokuyama Hirao Airport,Odate Airport,163,31860,"O-Air, Air Okaiken",P20,50,2.1,passenger
+Tokuyama Hirao Airport,Ogaki Airport,471,55272,"Okaiken Air, O-Air",P90,90,2.1,passenger
+Tokuyama Hirao Airport,Oita Airport,1621,38386,"O-Air, Air Okaiken",P110-100,130,1.0,passenger
+Tokuyama Hirao Airport,Okawa Airport,247,38130,"O-Air, Air Okaiken",P110-100,130,1.0,passenger
+Tokuyama Hirao Airport,Okayama-Sanzu Airport,336,38889,"Okaiken Air, O-Air",P110-100,130,1.0,passenger
+Tokuyama Hirao Airport,Sakai Airport,1169,41069,"Okaiken Air, O-Air",P110-100,130,1.1,passenger
+Tokuyama Hirao Airport,Sangoku-Minato Airport,584,44453,"Okaiken Air, O-Air",P20,50,3.0,passenger
+Tokuyama Hirao Airport,Sedo Airport,531,55045,"Okaiken Air, O-Air",P90,90,2.0,passenger
+Tokuyama Hirao Airport,Senboku Airport,153,33013,"O-Air, Air Okaiken",P20,50,2.2,passenger
+Tokuyama Hirao Airport,Sendai Airport,200,36972,"O-Air, Air Okaiken",P110-100,130,1.0,passenger
+Tokuyama Hirao Airport,Shimabara Airport,458,59732,"Okaiken Air, O-Air",P20,50,4.0,passenger
+Tokuyama Hirao Airport,Shinagawa Airport,239,97663,"Okaiken Air, Sanesair",P110-200,160,2.0,passenger
+Tokuyama Hirao Airport,Shiogami Airport,488,18840,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Tokuyama Hirao Airport,Shirakawa Tenno International Airport,728,241444,"Okaiken Air, Sanesair",P110-200,160,5.0,passenger
+Tokuyama Hirao Airport,Suzuka Airport,567,47589,"Okaiken Air, O-Air",P110-200,160,1.0,passenger
+Tokuyama Hirao Airport,Tabuse Airport,469,57800,"Okaiken Air, O-Air",P20,50,3.9,passenger
+Tokuyama Hirao Airport,Toyohama Airport,63,30333,"O-Air, Air Okaiken",P20,50,2.0,passenger
+Tokuyama Hirao Airport,Tsuda Airport,440,60906,"Okaiken Air, Sanesair",P20,50,4.1,passenger
+Tokuyama Hirao Airport,Tsukumo Airport,166,39524,"O-Air, Air Okaiken",P110-100,130,1.0,passenger
+Tokuyama Hirao Airport,Uken Airport,217,31041,"O-Air, Air Okaiken",P20,50,2.1,passenger
+Tokuyama Hirao Airport,Urayasu Airport,539,27227,"O-Air, Air Okaiken",P90,90,1.0,passenger
+Tokuyama Hirao Airport,Uruwa Airport,1167,11948,"O-Air, Air Okaiken",P90,90,0.4,passenger
+Tokuyama Hirao Airport,Waseda Airport,244,2637,"O-Air, Air Okaiken",P20,50,0.5,passenger
+Tokuyama Hirao Airport,Watarai Airport,978,37789,"Okaiken Air, O-Air",P110-100,130,1.0,passenger
+Tokuyama Hirao Airport,Yamagishi Airport,662,20385,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Tokuyama Hirao Airport,Yokokawa Airport,843,20212,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Tokuyama Hirao Airport,Yonezawa Airport,82,93639,"Okaiken Air, O-Air",S700,310,1.0,passenger
+Tokuyama Hirao Airport,Yuzawa Airport,786,27025,"O-Air, Air Okaiken",P90,90,1.0,passenger
+Shirakawa Tenno International Airport,Aizawa International Airport,759,24194,"Okaiken Air, Sanesair",P110-200,160,0.5,passenger
+Shirakawa Tenno International Airport,Akagi Airport,698,56954,"Okaiken Air, O-Air",P20,50,3.8,passenger
+Shirakawa Tenno International Airport,Aomori Airport,802,15818,"O-Air, Air Okaiken",P20,50,1.1,passenger
+Shirakawa Tenno International Airport,Daisen Airport,840,17094,"O-Air, Air Okaiken",P110-100,130,0.4,passenger
+Shirakawa Tenno International Airport,Fukui Airport,291,23628,"O-Air, Air Okaiken",P110-200,160,0.5,passenger
+Shirakawa Tenno International Airport,Fukushima Airport,790,189722,"Okaiken Air, Sanesair",P110-200,160,4.0,passenger
+Shirakawa Tenno International Airport,Gono Airport,240,33748,"O-Air, Air Okaiken",P110-100,130,0.9,passenger
+Shirakawa Tenno International Airport,Goshiki Airport,831,20935,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Shirakawa Tenno International Airport,Haru International Airport,465,81962,"Okaiken Air, Sanesair",P90,90,3.0,passenger
+Shirakawa Tenno International Airport,Ikata Airport,65,64130,"O-Air, Air Okaiken",P20,50,4.3,passenger
+Shirakawa Tenno International Airport,Ishii Airport,316,31747,"O-Air, Air Okaiken",P20,50,2.1,passenger
+Shirakawa Tenno International Airport,Ishijima Airport,694,197537,"Okaiken Air, Sanesair",P110-100,130,5.1,passenger
+Shirakawa Tenno International Airport,Ishiwara Airport,513,44532,"Okaiken Air, O-Air",P20,50,3.0,passenger
+Shirakawa Tenno International Airport,Kaita Airport,779,46324,"Okaiken Air, O-Air",S700,310,0.5,passenger
+Shirakawa Tenno International Airport,Kamezaki Airport,624,47037,"Okaiken Air, O-Air",S700,310,0.5,passenger
+Shirakawa Tenno International Airport,Kamiya Airport,136,39587,"O-Air, Air Okaiken",P110-100,130,1.0,passenger
+Shirakawa Tenno International Airport,Kesennuma Airport,151,38251,"O-Air, Air Okaiken",P110-100,130,1.0,passenger
+Shirakawa Tenno International Airport,Kii Airport,625,14683,"O-Air, Air Okaiken",P20,50,1.0,passenger
+Shirakawa Tenno International Airport,Kijimadaira Airport,460,74399,"Okaiken Air, O-Air",P20,50,5.0,passenger
+Shirakawa Tenno International Airport,Kiso Onan Airport,462,67999,"Okaiken Air, O-Air",P20,50,4.5,passenger
+Shirakawa Tenno International Airport,Kofuyama Airport,627,21399,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Shirakawa Tenno International Airport,Kudamatsu Airport,719,11256,"O-Air, Air Okaiken",P90,90,0.4,passenger
+Shirakawa Tenno International Airport,Kumagawa Airport,271,88256,"Okaiken Air, O-Air",P20,50,5.9,passenger
+Shirakawa Tenno International Airport,Kurosaki Airport,84,94535,"Okaiken Air, O-Air",P110-200,160,2.0,passenger
+Shirakawa Tenno International Airport,Kushimoto Airport,203,57258,"Okaiken Air, O-Air",P20,50,3.8,passenger
+Shirakawa Tenno International Airport,Matsumoto Airport,61,45197,"O-Air, Air Okaiken",P20,50,3.0,passenger
+Shirakawa Tenno International Airport,Minatojima Airport,140,70294,"Okaiken Air, O-Air",P20,50,4.7,passenger
+Shirakawa Tenno International Airport,Mizuno Airport,499,20399,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Shirakawa Tenno International Airport,Mutsu Airport,526,18771,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Shirakawa Tenno International Airport,Nagayama Airport,151,36006,"O-Air, Air Okaiken",P110-100,130,0.9,passenger
+Shirakawa Tenno International Airport,Noto Airport,642,101104,"Okaiken Air, Sanesair",P110-200,160,2.1,passenger
+Shirakawa Tenno International Airport,Obama Airport,177,38686,"O-Air, Air Okaiken",P110-100,130,1.0,passenger
+Shirakawa Tenno International Airport,Obara Airport,126,36400,"O-Air, Air Okaiken",P110-100,130,0.9,passenger
+Shirakawa Tenno International Airport,Oda Airport,866,11713,"O-Air, Air Okaiken",P90,90,0.4,passenger
+Shirakawa Tenno International Airport,Odate Airport,877,20893,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Shirakawa Tenno International Airport,Ogaki Airport,632,58934,"Okaiken Air, O-Air",P20,50,3.9,passenger
+Shirakawa Tenno International Airport,Oita Airport,894,55871,"Okaiken Air, O-Air",P90,90,2.1,passenger
+Shirakawa Tenno International Airport,Okawa Airport,513,34892,"O-Air, Air Okaiken",P110-100,130,0.9,passenger
+Shirakawa Tenno International Airport,Okayama-Sanzu Airport,425,42331,"Okaiken Air, O-Air",P20,50,2.8,passenger
+Shirakawa Tenno International Airport,Sakai Airport,473,66620,"Okaiken Air, O-Air",P20,50,4.5,passenger
+Shirakawa Tenno International Airport,Sangoku-Minato Airport,994,43612,"Okaiken Air, O-Air",P20,50,2.9,passenger
+Shirakawa Tenno International Airport,Sedo Airport,561,63814,"Okaiken Air, O-Air",P20,50,4.3,passenger
+Shirakawa Tenno International Airport,Senboku Airport,877,21175,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Shirakawa Tenno International Airport,Sendai Airport,912,25691,"O-Air, Air Okaiken",P90,90,1.0,passenger
+Shirakawa Tenno International Airport,Shimabara Airport,533,66943,"Okaiken Air, O-Air",P20,50,4.5,passenger
+Shirakawa Tenno International Airport,Shinagawa Airport,946,71311,"Okaiken Air, Sanesair",P20,50,4.8,passenger
+Shirakawa Tenno International Airport,Shinshiro Airport,749,28942,"O-Air, Air Okaiken",P20,50,1.9,passenger
+Shirakawa Tenno International Airport,Shiogami Airport,240,28543,"O-Air, Air Okaiken",P20,50,1.9,passenger
+Shirakawa Tenno International Airport,Suzuka Airport,228,77363,"Okaiken Air, O-Air",P110-100,130,2.0,passenger
+Shirakawa Tenno International Airport,Tabuse Airport,584,63262,"Okaiken Air, O-Air",P20,50,4.2,passenger
+Shirakawa Tenno International Airport,Toyohama Airport,741,15129,"O-Air, Air Okaiken",P20,50,1.0,passenger
+Shirakawa Tenno International Airport,Tsuda Airport,311,81275,"Okaiken Air, Sanesair",P90,90,3.0,passenger
+Shirakawa Tenno International Airport,Tsukumo Airport,588,30003,"O-Air, Air Okaiken",P20,50,2.0,passenger
+Shirakawa Tenno International Airport,Uken Airport,941,21953,"O-Air, Air Okaiken",P110-200,160,0.5,passenger
+Shirakawa Tenno International Airport,Urayasu Airport,292,39876,"O-Air, Air Okaiken",P110-100,130,1.0,passenger
+Shirakawa Tenno International Airport,Uruwa Airport,439,19881,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Shirakawa Tenno International Airport,Waseda Airport,954,1934,"O-Air, Air Okaiken",P20,50,0.5,passenger
+Shirakawa Tenno International Airport,Watarai Airport,250,71987,"Okaiken Air, O-Air",P20,50,4.8,passenger
+Shirakawa Tenno International Airport,Yamagishi Airport,76,51390,"O-Air, Air Okaiken",P90,90,1.9,passenger
+Shirakawa Tenno International Airport,Yokokawa Airport,120,47259,"O-Air, Air Okaiken",P110-200,160,1.0,passenger
+Shirakawa Tenno International Airport,Yonezawa Airport,795,49970,"Okaiken Air, O-Air",P110-200,160,1.0,passenger
+Shirakawa Tenno International Airport,Yuzawa Airport,62,77692,"O-Air, Air Okaiken",P110-100,130,2.0,passenger
+Mito Nado Kabe Airport,Aizawa International Airport,785,18392,"Okaiken Air, Sanesair",P110-100,130,0.5,passenger
+Mito Nado Kabe Airport,Akagi Airport,725,43233,"Okaiken Air, O-Air",P20,50,2.9,passenger
+Mito Nado Kabe Airport,Aomori Airport,778,12298,"O-Air, Air Okaiken",P90,90,0.5,passenger
+Mito Nado Kabe Airport,Daisen Airport,859,13047,"O-Air, Air Okaiken",P90,90,0.5,passenger
+Mito Nado Kabe Airport,Fukui Airport,301,17962,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Mito Nado Kabe Airport,Fukushima Airport,808,144793,"Okaiken Air, Sanesair",P110-200,160,3.0,passenger
+Mito Nado Kabe Airport,Gono Airport,254,25450,"O-Air, Air Okaiken",P90,90,0.9,passenger
+Mito Nado Kabe Airport,Goshiki Airport,851,15971,"O-Air, Air Okaiken",P20,50,1.1,passenger
+Mito Nado Kabe Airport,Haru International Airport,479,62396,"Okaiken Air, Sanesair",P20,50,4.2,passenger
+Mito Nado Kabe Airport,Ishii Airport,329,24079,"O-Air, Air Okaiken",P110-200,160,0.5,passenger
+Mito Nado Kabe Airport,Ishijima Airport,720,150008,"Okaiken Air, Sanesair",P20,50,10.0,passenger
+Mito Nado Kabe Airport,Ishiwara Airport,534,33778,"Okaiken Air, O-Air",P110-100,130,0.9,passenger
+Mito Nado Kabe Airport,Kaita Airport,805,35226,"Okaiken Air, O-Air",P110-100,130,0.9,passenger
+Mito Nado Kabe Airport,Kamezaki Airport,650,35669,"Okaiken Air, O-Air",P110-100,130,0.9,passenger
+Mito Nado Kabe Airport,Kamiya Airport,122,31631,"O-Air, Air Okaiken",P20,50,2.1,passenger
+Mito Nado Kabe Airport,Kesennuma Airport,166,28465,"O-Air, Air Okaiken",P20,50,1.9,passenger
+Mito Nado Kabe Airport,Kii Airport,603,11437,"O-Air, Air Okaiken",P90,90,0.4,passenger
+Mito Nado Kabe Airport,Kijimadaira Airport,487,56099,"Okaiken Air, O-Air",P90,90,2.1,passenger
+Mito Nado Kabe Airport,Kiso Onan Airport,489,51277,"Okaiken Air, O-Air",P90,90,1.9,passenger
+Mito Nado Kabe Airport,Kofuyama Airport,646,16289,"O-Air, Air Okaiken",P20,50,1.1,passenger
+Mito Nado Kabe Airport,Kudamatsu Airport,739,8576,"O-Air, Air Okaiken",P20,50,0.6,passenger
+Mito Nado Kabe Airport,Kumagawa Airport,247,70129,"Okaiken Air, O-Air",P20,50,4.7,passenger
+Mito Nado Kabe Airport,Kurosaki Airport,75,75661,"Okaiken Air, O-Air",P20,50,5.1,passenger
+Mito Nado Kabe Airport,Kushimoto Airport,220,42822,"Okaiken Air, O-Air",P20,50,2.9,passenger
+Mito Nado Kabe Airport,Matsumoto Airport,65,34002,"O-Air, Air Okaiken",P110-100,130,0.9,passenger
+Mito Nado Kabe Airport,Minatojima Airport,166,50943,"Okaiken Air, O-Air",P90,90,1.9,passenger
+Mito Nado Kabe Airport,Mizuno Airport,476,15953,"O-Air, Air Okaiken",P20,50,1.1,passenger
+Mito Nado Kabe Airport,Mutsu Airport,502,14677,"O-Air, Air Okaiken",P20,50,1.0,passenger
+Mito Nado Kabe Airport,Nagayama Airport,130,29187,"O-Air, Air Okaiken",P20,50,2.0,passenger
+Mito Nado Kabe Airport,Noto Airport,668,76699,"Okaiken Air, Sanesair",P110-100,130,2.0,passenger
+Mito Nado Kabe Airport,Obama Airport,152,31387,"O-Air, Air Okaiken",P20,50,2.1,passenger
+Mito Nado Kabe Airport,Obara Airport,137,27192,"O-Air, Air Okaiken",P90,90,1.0,passenger
+Mito Nado Kabe Airport,Oda Airport,892,8917,"O-Air, Air Okaiken",P20,50,0.6,passenger
+Mito Nado Kabe Airport,Odate Airport,896,15952,"O-Air, Air Okaiken",P20,50,1.1,passenger
+Mito Nado Kabe Airport,Ogaki Airport,659,44675,"Okaiken Air, O-Air",P20,50,3.0,passenger
+Mito Nado Kabe Airport,Oita Airport,874,43319,"Okaiken Air, O-Air",P20,50,2.9,passenger
+Mito Nado Kabe Airport,Okawa Airport,530,26535,"O-Air, Air Okaiken",P90,90,1.0,passenger
+Mito Nado Kabe Airport,Okayama-Sanzu Airport,441,32144,"Okaiken Air, O-Air",P20,50,2.1,passenger
+Mito Nado Kabe Airport,Sakai Airport,447,52270,"Okaiken Air, O-Air",P90,90,1.9,passenger
+Mito Nado Kabe Airport,Sangoku-Minato Airport,1020,33246,"Okaiken Air, O-Air",P20,50,2.2,passenger
+Mito Nado Kabe Airport,Sedo Airport,588,48286,"Okaiken Air, O-Air",P110-200,160,1.0,passenger
+Mito Nado Kabe Airport,Senboku Airport,897,16161,"O-Air, Air Okaiken",P20,50,1.1,passenger
+Mito Nado Kabe Airport,Sendai Airport,931,19620,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Mito Nado Kabe Airport,Shimabara Airport,559,50643,"Okaiken Air, O-Air",P110-200,160,1.1,passenger
+Mito Nado Kabe Airport,Shinagawa Airport,964,54494,"Okaiken Air, Sanesair",P90,90,2.0,passenger
+Mito Nado Kabe Airport,Shinshiro Airport,768,22069,"O-Air, Air Okaiken",P110-200,160,0.5,passenger
+Mito Nado Kabe Airport,Shiogami Airport,261,21321,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Mito Nado Kabe Airport,Suzuka Airport,255,57224,"Okaiken Air, O-Air",P20,50,3.8,passenger
+Mito Nado Kabe Airport,Tabuse Airport,610,47927,"Okaiken Air, O-Air",P110-200,160,1.0,passenger
+Mito Nado Kabe Airport,Toyohama Airport,760,11535,"O-Air, Air Okaiken",P90,90,0.4,passenger
+Mito Nado Kabe Airport,Tsuda Airport,326,61497,"Okaiken Air, Sanesair",P20,50,4.1,passenger
+Mito Nado Kabe Airport,Tsukumo Airport,606,22837,"O-Air, Air Okaiken",P110-200,160,0.5,passenger
+Mito Nado Kabe Airport,Uken Airport,962,16757,"O-Air, Air Okaiken",P20,50,1.1,passenger
+Mito Nado Kabe Airport,Urayasu Airport,318,29772,"O-Air, Air Okaiken",P20,50,2.0,passenger
+Mito Nado Kabe Airport,Uruwa Airport,418,15558,"O-Air, Air Okaiken",P20,50,1.0,passenger
+Mito Nado Kabe Airport,Waseda Airport,973,1477,"O-Air, Air Okaiken",P20,50,0.5,passenger
+Mito Nado Kabe Airport,Watarai Airport,232,56842,"Okaiken Air, O-Air",P20,50,3.8,passenger
+Mito Nado Kabe Airport,Yamagishi Airport,90,37260,"O-Air, Air Okaiken",P110-100,130,1.0,passenger
+Mito Nado Kabe Airport,Yokokawa Airport,96,39306,"O-Air, Air Okaiken",P110-100,130,1.0,passenger
+Mito Nado Kabe Airport,Yonezawa Airport,814,38122,"Okaiken Air, O-Air",P110-100,130,1.0,passenger
+Aizawa International Airport,Akagi Airport,61,82254,"Okaiken Air, O-Air",P90,90,3.1,passenger
+Aizawa International Airport,Aomori Airport,1513,7795,"O-Air, Air Okaiken",P90,90,0.3,passenger
+Aizawa International Airport,Ayabe Airport,789,40118,"O-Air, Air Okaiken",P110-100,130,1.0,passenger
+Aizawa International Airport,Daisen Airport,591,11897,"O-Air, Air Okaiken",P90,90,0.4,passenger
+Aizawa International Airport,Fukui Airport,718,10600,"O-Air, Air Okaiken",P90,90,0.4,passenger
+Aizawa International Airport,Fukushima Airport,618,15999,"Okaiken Air, Sanesair",P20,50,1.1,passenger
+Aizawa International Airport,Gono Airport,678,14439,"O-Air, Air Okaiken",P20,50,1.0,passenger
+Aizawa International Airport,Goshiki Airport,548,14904,"O-Air, Air Okaiken",P20,50,1.0,passenger
+Aizawa International Airport,Haru International Airport,654,44763,"Okaiken Air, Sanesair",P20,50,3.0,passenger
+Aizawa International Airport,Ikata Airport,792,16450,"O-Air, Air Okaiken",P20,50,1.1,passenger
+Aizawa International Airport,Ishii Airport,675,14979,"O-Air, Air Okaiken",P20,50,1.0,passenger
+Aizawa International Airport,Ishijima Airport,91,247518,"Okaiken Air, Sanesair",P110-200,160,5.2,passenger
+Aizawa International Airport,Ishiwara Airport,502,27613,"Okaiken Air, O-Air",P90,90,1.0,passenger
+Aizawa International Airport,Kamezaki Airport,141,48717,"Okaiken Air, O-Air",P110-200,160,1.0,passenger
+Aizawa International Airport,Kamiya Airport,849,12833,"O-Air, Air Okaiken",P90,90,0.5,passenger
+Aizawa International Airport,Kesennuma Airport,694,13803,"O-Air, Air Okaiken",P90,90,0.5,passenger
+Aizawa International Airport,Kii Airport,1328,6941,"O-Air, Air Okaiken",P20,50,0.5,passenger
+Aizawa International Airport,Kijimadaira Airport,300,53172,"Okaiken Air, O-Air",P90,90,2.0,passenger
+Aizawa International Airport,Kiso Onan Airport,299,48729,"Okaiken Air, O-Air",P110-200,160,1.0,passenger
+Aizawa International Airport,Kofuyama Airport,514,14117,"O-Air, Air Okaiken",P90,90,0.5,passenger
+Aizawa International Airport,Kosakamoto Airport,743,35145,"O-Air, Air Okaiken",P110-100,130,0.9,passenger
+Aizawa International Airport,Kudamatsu Airport,525,7733,"O-Air, Air Okaiken",P20,50,0.5,passenger
+Aizawa International Airport,Kumagawa Airport,1008,34294,"Okaiken Air, O-Air",P110-100,130,0.9,passenger
+Aizawa International Airport,Kurosaki Airport,800,26433,"Okaiken Air, O-Air",P90,90,1.0,passenger
+Aizawa International Airport,Kushimoto Airport,658,23347,"Okaiken Air, O-Air",P110-200,160,0.5,passenger
+Aizawa International Airport,Matsumoto Airport,765,11477,"O-Air, Air Okaiken",P90,90,0.4,passenger
+Aizawa International Airport,Minatojima Airport,621,25682,"Okaiken Air, O-Air",P90,90,1.0,passenger
+Aizawa International Airport,Mizuno Airport,1217,9189,"O-Air, Air Okaiken",P20,50,0.6,passenger
+Aizawa International Airport,Mutsu Airport,1250,8532,"O-Air, Air Okaiken",P20,50,0.6,passenger
+Aizawa International Airport,Nagayama Airport,886,11928,"O-Air, Air Okaiken",P90,90,0.4,passenger
+Aizawa International Airport,Noto Airport,148,103982,"Okaiken Air, Sanesair",P90,90,3.9,passenger
+Aizawa International Airport,Obama Airport,929,13326,"O-Air, Air Okaiken",P90,90,0.5,passenger
+Aizawa International Airport,Obara Airport,728,12124,"O-Air, Air Okaiken",P90,90,0.5,passenger
+Aizawa International Airport,Oda Airport,147,13409,"O-Air, Air Okaiken",P90,90,0.5,passenger
+Aizawa International Airport,Odate Airport,638,14372,"O-Air, Air Okaiken",P20,50,1.0,passenger
+Aizawa International Airport,Ogaki Airport,127,63596,"Okaiken Air, O-Air",P20,50,4.2,passenger
+Aizawa International Airport,Oita Airport,1534,28462,"O-Air, Air Okaiken",P110-300,200,0.5,passenger
+Aizawa International Airport,Okawa Airport,600,20326,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Aizawa International Airport,Okayama-Sanzu Airport,626,22748,"Okaiken Air, O-Air",P110-200,160,0.5,passenger
+Aizawa International Airport,Sakai Airport,1224,29392,"Okaiken Air, O-Air",P20,50,2.0,passenger
+Aizawa International Airport,Sangoku-Minato Airport,246,43753,"Okaiken Air, O-Air",P20,50,2.9,passenger
+Aizawa International Airport,Sedo Airport,209,55481,"Okaiken Air, O-Air",P90,90,2.1,passenger
+Aizawa International Airport,Senboku Airport,609,14805,"O-Air, Air Okaiken",P20,50,1.0,passenger
+Aizawa International Airport,Sendai Airport,669,17621,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Aizawa International Airport,Shimabara Airport,227,55539,"Okaiken Air, O-Air",P90,90,2.1,passenger
+Aizawa International Airport,Shinagawa Airport,705,48641,"Okaiken Air, Sanesair",P110-200,160,1.0,passenger
+Aizawa International Airport,Shinshiro Airport,554,19793,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Aizawa International Airport,Shiogami Airport,602,12731,"O-Air, Air Okaiken",P90,90,0.5,passenger
+Aizawa International Airport,Suzuka Airport,531,35414,"Okaiken Air, O-Air",P110-100,130,0.9,passenger
+Aizawa International Airport,Tabuse Airport,175,59357,"Okaiken Air, O-Air",P20,50,4.0,passenger
+Aizawa International Airport,Toyohama Airport,578,10156,"O-Air, Air Okaiken",P90,90,0.4,passenger
+Aizawa International Airport,Tsuda Airport,647,38704,"Okaiken Air, Sanesair",P110-100,130,1.0,passenger
+Aizawa International Airport,Tsukumo Airport,573,18631,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Aizawa International Airport,Uken Airport,572,16081,"O-Air, Air Okaiken",P20,50,1.1,passenger
+Aizawa International Airport,Urayasu Airport,467,20820,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Aizawa International Airport,Uruwa Airport,1133,8780,"O-Air, Air Okaiken",P20,50,0.6,passenger
+Aizawa International Airport,Waseda Airport,703,1324,"O-Air, Air Okaiken",P20,50,0.5,passenger
+Aizawa International Airport,Watarai Airport,951,27754,"Okaiken Air, O-Air",P90,90,1.0,passenger
+Aizawa International Airport,Yamagishi Airport,735,14293,"O-Air, Air Okaiken",P20,50,1.0,passenger
+Aizawa International Airport,Yokokawa Airport,872,14527,"O-Air, Air Okaiken",P20,50,1.0,passenger
+Aizawa International Airport,Yonezawa Airport,584,34257,"Okaiken Air, O-Air",P110-100,130,0.9,passenger
+Aizawa International Airport,Yuzawa Airport,817,19390,"O-Air, Air Okaiken",P110-100,130,0.5,passenger
+Noto Airport,Haru International Airport,623,45530,"Okaiken Air, O-Air",P20,50,3.0,passenger
+Noto Airport,Shinagawa Airport,778,46992,"Okaiken Air, O-Air",S700,310,0.5,passenger
+Haru International Airport,Shinagawa Airport,499,54895,"Okaiken Air, O-Air",P90,90,2.0,passenger
+Noto Airport,Tsuda Airport,582,40165,"Okaiken Air, O-Air",P110-100,130,1.0,passenger
+Shinagawa Airport,Tsuda Airport,642,38809,"Okaiken Air, O-Air",P110-100,130,1.0,passenger
+Noto Airport,Kurosaki Airport,674,28068,"Okaiken Air, O-Air",P90,90,1.0,passenger
+Haru International Airport,Kurosaki Airport,548,30176,"Okaiken Air, O-Air",P20,50,2.0,passenger
+Tsuda Airport,Kurosaki Airport,394,33870,"Okaiken Air, O-Air",P110-100,130,0.9,passenger
+Noto Airport,Suzuka Airport,418,38508,"Okaiken Air, O-Air",P110-100,130,1.0,passenger
+Haru International Airport,Suzuka Airport,390,39454,"Okaiken Air, O-Air",P110-100,130,1.0,passenger
+Shinagawa Airport,Suzuka Airport,801,30668,"Okaiken Air, O-Air",P20,50,2.0,passenger
+Tsuda Airport,Sakai Airport,729,35237,"O-Air, Air Okaiken",P110-100,130,0.9,passenger
+Kurosaki Airport,Sakai Airport,424,42596,"O-Air, Air Okaiken",P20,50,2.8,passenger
+Suzuka Airport,Sakai Airport,698,35777,"O-Air, Air Okaiken",P110-100,130,0.9,passenger
+Shinagawa Airport,Kurosaki Airport,1026,24229,"O-Air, Air Okaiken",P110-200,160,0.5,passenger
+Haru International Airport,Sakai Airport,864,33203,"O-Air, Air Okaiken",P20,50,2.2,passenger
+Noto Airport,Yonezawa Airport,639,33194,"O-Air, Air Okaiken",P20,50,2.2,passenger
+Haru International Airport,Yonezawa Airport,365,40382,"O-Air, Air Okaiken",P110-100,130,1.0,passenger
+Tsuda Airport,Yonezawa Airport,497,36246,"O-Air, Air Okaiken",P110-100,130,0.9,passenger
+Suzuka Airport,Yonezawa Airport,643,33122,"O-Air, Air Okaiken",P20,50,2.2,passenger
+Haru International Airport,Kamezaki Airport,580,29696,"O-Air, Air Okaiken",P20,50,2.0,passenger
+Shinagawa Airport,Kamezaki Airport,733,27360,"O-Air, Air Okaiken",P90,90,1.0,passenger
+Tsuda Airport,Kamezaki Airport,545,30350,"O-Air, Air Okaiken",P20,50,2.0,passenger
+Kurosaki Airport,Kamezaki Airport,661,28368,"O-Air, Air Okaiken",P20,50,1.9,passenger
+Okami-Tobu International Airport,Suzuka Airport,620,0,Sanesexpress,S600F,0,0.5,cargo
+Okami-Tobu International Airport,Ishijima Airport,587,0,Sanesexpress,S600F,0,0.5,cargo
+Okami-Tobu International Airport,Kurosaki Airport,857,0,Sanesexpress,S600F,0,0.5,cargo
+Okami-Tobu International Airport,Noto Airport,600,0,Sanesexpress,S600F,0,0.5,cargo
+Okami-Tobu International Airport,Haru International Airport,364,0,Sanesexpress,S600F,0,0.5,cargo
+Okami-Tobu International Airport,Shinagawa Airport,189,0,Sanesexpress,S600F,0,0.5,cargo
+Okami-Tobu International Airport,Okayama-Sanzu Airport,381,0,Sanesexpress,S600F,0,0.5,cargo
+Okami-Tobu International Airport,Sedo Airport,574,0,Sanesexpress,S600F,0,0.5,cargo
+Tokuyama Hirao Airport,Suzuka Airport,567,0,Sanesexpress,S600F,0,0.5,cargo
+Tokuyama Hirao Airport,Ishijima Airport,552,0,Sanesexpress,S600F,0,0.5,cargo
+Tokuyama Hirao Airport,Kurosaki Airport,806,0,Sanesexpress,S600F,0,0.5,cargo
+Tokuyama Hirao Airport,Noto Airport,562,0,Sanesexpress,S600F,0,0.5,cargo
+Tokuyama Hirao Airport,Haru International Airport,322,0,Sanesexpress,S600F,0,0.5,cargo
+Tokuyama Hirao Airport,Shinagawa Airport,239,0,Sanesexpress,S600F,0,0.5,cargo
+Tokuyama Hirao Airport,Okayama-Sanzu Airport,336,0,Sanesexpress,S600F,0,0.5,cargo
+Tokuyama Hirao Airport,Sedo Airport,531,0,Sanesexpress,S600F,0,0.5,cargo
+Shirakawa Tenno International Airport,Suzuka Airport,228,0,Sanesexpress,S600F,0,0.5,cargo
+Shirakawa Tenno International Airport,Ishijima Airport,694,0,Sanesexpress,S600F,0,0.5,cargo
+Shirakawa Tenno International Airport,Kurosaki Airport,84,0,Sanesexpress,S600F,0,0.5,cargo
+Shirakawa Tenno International Airport,Noto Airport,642,0,Sanesexpress,S600F,0,0.5,cargo
+Shirakawa Tenno International Airport,Haru International Airport,465,0,Sanesexpress,S600F,0,0.5,cargo
+Shirakawa Tenno International Airport,Shinagawa Airport,946,0,Sanesexpress,S600F,0,0.5,cargo
+Shirakawa Tenno International Airport,Okayama-Sanzu Airport,425,0,Sanesexpress,S600F,0,0.5,cargo
+Shirakawa Tenno International Airport,Sedo Airport,561,0,Sanesexpress,S600F,0,0.5,cargo
+Mito Nado Kabe Airport,Suzuka Airport,255,0,Sanesexpress,S600F,0,0.5,cargo
+Mito Nado Kabe Airport,Ishijima Airport,720,0,Sanesexpress,S600F,0,0.5,cargo
+Mito Nado Kabe Airport,Kurosaki Airport,75,0,Sanesexpress,S600F,0,0.5,cargo
+Mito Nado Kabe Airport,Noto Airport,668,0,Sanesexpress,S600F,0,0.5,cargo
+Mito Nado Kabe Airport,Haru International Airport,479,0,Sanesexpress,S600F,0,0.5,cargo
+Mito Nado Kabe Airport,Shinagawa Airport,964,0,Sanesexpress,S600F,0,0.5,cargo
+Mito Nado Kabe Airport,Okayama-Sanzu Airport,441,0,Sanesexpress,S600F,0,0.5,cargo
+Mito Nado Kabe Airport,Sedo Airport,588,0,Sanesexpress,S600F,0,0.5,cargo
+Aizawa International Airport,Suzuka Airport,531,0,Sanesexpress,S600F,0,0.5,cargo
+Aizawa International Airport,Ishijima Airport,91,0,Sanesexpress,S600F,0,0.5,cargo
+Aizawa International Airport,Kurosaki Airport,800,0,Sanesexpress,S600F,0,0.5,cargo
+Aizawa International Airport,Noto Airport,148,0,Sanesexpress,S600F,0,0.5,cargo
+Aizawa International Airport,Haru International Airport,654,0,Sanesexpress,S600F,0,0.5,cargo
+Aizawa International Airport,Shinagawa Airport,705,0,Sanesexpress,S600F,0,0.5,cargo
+Aizawa International Airport,Okayama-Sanzu Airport,626,0,Sanesexpress,S600F,0,0.5,cargo
+Aizawa International Airport,Sedo Airport,209,0,Sanesexpress,S600F,0,0.5,cargo

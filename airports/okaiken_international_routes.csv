@@ -1,0 +1,66 @@
+from,to,km,est_pax,airlines,aircraft,source
+Okami-Tobu International Airport,Yomitan International Airport,758,9045547,"Okaiken Air, Yanbaru Airlines",P20 turboprop,model
+Okami-Tobu International Airport,Miyagami International Airport,2059,6500000,"Okaiken Air, Nakamizu Airlines",P90 regional jet,model
+Shirakawa Tenno International Airport,Miyagami International Airport,1323,4048159,"Sanesair, Nakamizu Airlines",P20 turboprop,model
+Okami-Tobu International Airport,Agarihama Airport,361,3491286,"Okaiken Air, Yanbaru Airlines",P20 turboprop,model
+Shirakawa Tenno International Airport,Yomitan International Airport,1464,1079433,"Sanesair, Yanbaru Airlines",P20 turboprop,model
+Okami-Tobu International Airport,Agarishima Airport,310,996053,"Okaiken Air, Yanbaru Airlines",P20 turboprop,model
+Shirakawa Tenno International Airport,Agarihama Airport,1042,228312,"Sanesair, Yanbaru Airlines",P20 turboprop,model
+Aizawa International Airport,Miyagami International Airport,2026,170906,"Sanesair, Nakamizu Airlines",P90 regional jet,model
+Aizawa International Airport,Yomitan International Airport,1228,112483,"Sanesair, Yanbaru Airlines",P20 turboprop,model
+Okami-Tobu International Airport,Fangatapu International Airport,881,85664,"Okaiken Air, Vaiahi Airlines",P20 turboprop,model
+Shirakawa Tenno International Airport,Agarishima Airport,1000,55173,"Sanesair, Yanbaru Airlines",P20 turboprop,model
+Aizawa International Airport,Agarihama Airport,887,23243,"Sanesair, Yanbaru Airlines",P20 turboprop,model
+Shirakawa Tenno International Airport,Fangatapu International Airport,1131,18882,"Sanesair, Vaiahi Airlines",P20 turboprop,model
+Aizawa International Airport,Fangatapu International Airport,405,7060,"Sanesair, Vaiahi Airlines",P20 turboprop,model
+Aizawa International Airport,Agarishima Airport,838,5759,"Sanesair, Yanbaru Airlines",P20 turboprop,model
+Okami-Tobu International Airport,Aoyama–Maekawa International Airport,1880,412000,"Okaiken Air, Nakamizu Airlines",P90 regional jet,model
+Okami-Tobu International Airport,Alunzaro International Airport,13659,20045,"Baliscana, Okaiken Air, Sanesair",S900,model
+Okami-Tobu International Airport,Concordia International Airport,13659,20045,"Baliscana, Okaiken Air, Sanesair",S900,model
+Okami-Tobu International Airport,Novalia International Airport,13659,20045,"Baliscana, Okaiken Air, Sanesair",S900,model
+Okami-Tobu International Airport,Ampuria International Airport,14821,20000,"SAK Volisania, Okaiken Air, Sanesair",P700 (payload-limited),model
+Okami-Tobu International Airport,Sant Cristòfor International Airport,12200,23747,"Aeroístmus, Okaiken Air, Sanesair",S700,model
+Okami-Tobu International Airport,Cecilio Ríos International Airport,12200,23747,"Aeroístmus, Okaiken Air, Sanesair",S700,model
+Okami-Tobu International Airport,Capua International Airport,14359,20000,"Aviolinee Echiane, Okaiken Air, Sanesair",P700 (payload-limited),model
+Yomitan International Airport,Tokuyama Hirao Airport,808,1491744,"Yanbaru Airlines, Peach Okaiken",P90,short-haul-neighbour
+Yomitan International Airport,Mito Nado Kabe Airport,1505,300402,"Yanbaru Airlines, Peach Okaiken",P90,short-haul-neighbour
+Yomitan International Airport,Fukushima Airport,718,74916,"Yanbaru Airlines, Peach Okaiken",P90,short-haul-neighbour
+Yomitan International Airport,Shinagawa Airport,569,41781,"Yanbaru Airlines, Peach Okaiken",P90,short-haul-neighbour
+Yomitan International Airport,Ishijima Airport,1296,60103,"Yanbaru Airlines, Peach Okaiken",P90,short-haul-neighbour
+Yomitan International Airport,Haru International Airport,1027,42140,"Yanbaru Airlines, Peach Okaiken",P90,short-haul-neighbour
+Yomitan International Airport,Yonezawa Airport,728,21535,"Yanbaru Airlines, Peach Okaiken",P90,short-haul-neighbour
+Yomitan International Airport,Noto Airport,1325,51847,"Yanbaru Airlines, Peach Okaiken",P90,short-haul-neighbour
+Agarihama Airport,Tokuyama Hirao Airport,406,1491744,"Yanbaru Airlines, Peach Okaiken",P90,short-haul-neighbour
+Agarihama Airport,Fukushima Airport,306,74916,"Yanbaru Airlines, Peach Okaiken",P90,short-haul-neighbour
+Agarihama Airport,Mito Nado Kabe Airport,1083,300402,"Yanbaru Airlines, Peach Okaiken",P90,short-haul-neighbour
+Agarihama Airport,Yonezawa Airport,325,21535,"Yanbaru Airlines, Peach Okaiken",P90,short-haul-neighbour
+Agarishima Airport,Tokuyama Hirao Airport,356,1491744,"Yanbaru Airlines, Peach Okaiken",P90,short-haul-neighbour
+Agarishima Airport,Fukushima Airport,257,74916,"Yanbaru Airlines, Peach Okaiken",P90,short-haul-neighbour
+Agarishima Airport,Mito Nado Kabe Airport,1041,300402,"Yanbaru Airlines, Peach Okaiken",P90,short-haul-neighbour
+Fangatapu International Airport,Tokuyama Hirao Airport,1042,1491744,"Vaiahi Airlines, Peach Okaiken",P90,short-haul-neighbour
+Fangatapu International Airport,Mito Nado Kabe Airport,1323,300402,"Vaiahi Airlines, Peach Okaiken",P90,short-haul-neighbour
+Fangatapu International Airport,Ishijima Airport,617,60103,"Vaiahi Airlines, Peach Okaiken",P90,short-haul-neighbour
+Fangatapu International Airport,Noto Airport,662,51847,"Vaiahi Airlines, Peach Okaiken",P90,short-haul-neighbour
+Fangatapu International Airport,Fukushima Airport,1129,74916,"Vaiahi Airlines, Peach Okaiken",P90,short-haul-neighbour
+Fangatapu International Airport,Akagi Airport,635,18245,"Vaiahi Airlines, Peach Okaiken",P90,short-haul-neighbour
+Miyagami International Airport,Tokuyama Hirao Airport,2011,1491744,"Nakamizu Airlines, Peach Okaiken",P90,short-haul-neighbour
+Miyagami International Airport,Mito Nado Kabe Airport,1281,300402,"Nakamizu Airlines, Peach Okaiken",P90,short-haul-neighbour
+Miyagami International Airport,Sakai Airport,843,23262,"Nakamizu Airlines, Peach Okaiken",P90,short-haul-neighbour
+Miyagami International Airport,Fukushima Airport,2052,74916,"Nakamizu Airlines, Peach Okaiken",P90,short-haul-neighbour
+Aoyama–Maekawa International Airport,Tokuyama Hirao Airport,1988,1491744,"Nakamizu Airlines, Peach Okaiken",P90,short-haul-neighbour
+Aoyama–Maekawa International Airport,Mito Nado Kabe Airport,1278,300402,"Nakamizu Airlines, Peach Okaiken",P90,short-haul-neighbour
+Aoyama–Maekawa International Airport,Sakai Airport,831,23262,"Nakamizu Airlines, Peach Okaiken",P90,short-haul-neighbour
+Aoyama–Maekawa International Airport,Fukushima Airport,2021,74916,"Nakamizu Airlines, Peach Okaiken",P90,short-haul-neighbour
+Tokuyama Hirao Airport,Yomitan International Airport,808,0,Sanesexpress,S600F,intl-cargo
+Tokuyama Hirao Airport,Agarihama Airport,406,0,Sanesexpress,S600F,intl-cargo
+Tokuyama Hirao Airport,Agarishima Airport,356,0,Sanesexpress,S600F,intl-cargo
+Tokuyama Hirao Airport,Fangatapu International Airport,1042,0,Sanesexpress,S600F,intl-cargo
+Tokuyama Hirao Airport,Miyagami International Airport,2011,0,Sanesexpress,S600F,intl-cargo
+Tokuyama Hirao Airport,Aoyama–Maekawa International Airport,1988,0,Sanesexpress,S600F,intl-cargo
+Shirakawa Tenno International Airport,Aoyama–Maekawa International Airport,1303,0,Sanesexpress,S600F,intl-cargo
+Aizawa International Airport,Aoyama–Maekawa International Airport,2043,0,Sanesexpress,S600F,intl-cargo
+Okami-Tobu International Airport,Tsakhalapishi International Airport,10059,0,"Hachinawa Airlines, Okaiken Air, Sanesair",S700,long-haul
+Okami-Tobu International Airport,Tsulahikwasha International Airport,10059,0,"Hachinawa Airlines, Okaiken Air, Sanesair",S700,long-haul
+Okami-Tobu International Airport,Tamsui Main International Airport,9907,0,"Air Sinchew, Okaiken Air, Sanesair",S700,long-haul
+Okami-Tobu International Airport,Hachintala Damo International Airport,10189,0,"Air Sinchew, Okaiken Air, Sanesair",S700,long-haul
+Shirakawa Tenno International Airport,Tamsui Main International Airport,9244,0,"Air Sinchew, Okaiken Air, Sanesair",S700,long-haul
